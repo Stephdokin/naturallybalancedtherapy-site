@@ -37,6 +37,9 @@ jobs:
           esac
           echo "FTP_SERVER is ${#FTP_SERVER} characters"
           getent hosts "$FTP_SERVER" || { echo "FTP_SERVER does not resolve in DNS"; getent hosts ftp.naturallybalancedtherapy.ca || echo "ftp.naturallybalancedtherapy.ca does not resolve"; getent hosts naturallybalancedtherapy.ca || echo "naturallybalancedtherapy.ca does not resolve"; exit 1; }
+          echo "FTPS certificate names (FTP_SERVER must match one of these):"
+          echo | timeout 20 openssl s_client -starttls ftp -connect "$FTP_SERVER:21" 2>/dev/null \
+            | openssl x509 -noout -subject -ext subjectAltName 2>/dev/null || echo "Could not read certificate"
 
       - name: Refuse to deploy a blog folder
         run: |
