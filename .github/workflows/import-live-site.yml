@@ -14,6 +14,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Check FTP_SERVER secret
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+        run: |
+          case "$FTP_SERVER" in
+            "") echo "FTP_SERVER secret is empty or missing"; exit 1;;
+            *://*|*/*) echo "FTP_SERVER must be a bare host name, no ftp:// or https:// and no slashes"; exit 1;;
+            *" "*|*$'\t'*|*$'\n'*|*$'\r'*) echo "FTP_SERVER contains spaces or line breaks"; exit 1;;
+          esac
+          echo "FTP_SERVER is ${#FTP_SERVER} characters"
+          getent hosts "$FTP_SERVER" || { echo "FTP_SERVER does not resolve in DNS"; getent hosts ftp.naturallybalancedtherapy.ca || echo "ftp.naturallybalancedtherapy.ca does not resolve"; getent hosts naturallybalancedtherapy.ca || echo "naturallybalancedtherapy.ca does not resolve"; exit 1; }
+
       - name: Install lftp
         run: sudo apt-get update -q && sudo apt-get install -y -q lftp
 
