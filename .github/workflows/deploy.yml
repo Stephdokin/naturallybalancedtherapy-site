@@ -1,0 +1,55 @@
+name: Deploy to GoDaddy
+
+# Deploys the contents of site/ to public_html on every push to main.
+# The WordPress blog in public_html/blog is never uploaded, changed or deleted.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run: only list what would change"
+        type: boolean
+        default: true
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Refuse to deploy a blog folder
+        run: |
+          if [ -e site/blog ]; then
+            echo "site/blog exists. The live /blog is WordPress and must not be overwritten. Remove site/blog."
+            exit 1
+          fi
+
+      - name: Upload changed files over FTPS
+        # SamKirkland/FTP-Deploy-Action v4.4.0, pinned to its commit
+        uses: SamKirkland/FTP-Deploy-Action@110f9186c050f71550953127052e77650219c287
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          port: 21
+          local-dir: ./site/
+          server-dir: ./
+          dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+          exclude: |
+            blog
+            blog/**
+            cgi-bin/**
+            .well-known/**
+            **/.git*
+            **/.git*/**
+            **/.DS_Store
