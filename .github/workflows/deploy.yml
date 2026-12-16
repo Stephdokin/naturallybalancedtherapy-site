@@ -68,3 +68,4 @@ jobs:
             **/.git*
             **/.git*/**
             **/.DS_Store
+            .ftpquota

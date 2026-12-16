@@ -48,6 +48,7 @@ jobs:
               --exclude-glob cgi-bin/ \
               --exclude-glob .well-known/ \
               --exclude-glob .ftp-deploy-sync-state.json \
+              --exclude-glob .ftpquota \
               --exclude-glob error_log \
               ./ site/;
             bye"
