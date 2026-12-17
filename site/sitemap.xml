@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url>
@@ -46,6 +46,10 @@
   </url>
 
   <url>
+    <loc>https://www.naturallybalancedtherapy.ca/counselling</loc>
+  </url>
+
+  <url>
     <loc>https://www.naturallybalancedtherapy.ca/laser_therapy</loc>
   </url>
 
@@ -79,6 +83,14 @@
 
   <url>
     <loc>https://www.naturallybalancedtherapy.ca/chiro_preventative_health</loc>
+  </url>
+
+  <url>
+    <loc>https://www.naturallybalancedtherapy.ca/chiro_chronic_pain</loc>
+  </url>
+
+  <url>
+    <loc>https://www.naturallybalancedtherapy.ca/chiro_mva</loc>
   </url>
 
   <url>
@@ -143,6 +155,26 @@
 
   <url>
     <loc>https://www.naturallybalancedtherapy.ca/naturopathic_complex_health</loc>
+  </url>
+
+  <url>
+    <loc>https://www.naturallybalancedtherapy.ca/counselling_therapy_options</loc>
+  </url>
+
+  <url>
+    <loc>https://www.naturallybalancedtherapy.ca/counselling_perimenopause</loc>
+  </url>
+
+  <url>
+    <loc>https://www.naturallybalancedtherapy.ca/counselling_perinatal</loc>
+  </url>
+
+  <url>
+    <loc>https://www.naturallybalancedtherapy.ca/counselling_trauma_grief</loc>
+  </url>
+
+  <url>
+    <loc>https://www.naturallybalancedtherapy.ca/privacy_policy</loc>
   </url>
 
 </urlset>
