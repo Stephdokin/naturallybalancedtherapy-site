@@ -4208,3 +4208,55 @@ a.read-more-btn {
     font-size: 0.95em;
   }
 }
+
+
+/* Sticky top menu: stays at the top while you scroll */
+.topnav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #ffffff;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.06);
+}
+
+@media screen and (max-width: 850px) {
+  /* smaller logo so the sticky bar doesn't fill a phone screen */
+  .topnav .logo img {
+    width: 110px;
+  }
+
+  /* an open menu scrolls inside itself if it's taller than the screen */
+  .topnav.responsive {
+    max-height: 100vh;
+    overflow-y: auto;
+  }
+}
+
+
+/* Sticky menu shrinks after scrolling (class added by /Scripts/nav-shrink.js) */
+.topnav,
+.topnav .logo img {
+  transition: padding 0.25s ease, width 0.25s ease;
+}
+
+.topnav.scrolled {
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+
+.topnav.scrolled .logo img {
+  width: 90px;
+}
+
+@media screen and (max-width: 850px) {
+  .topnav.scrolled .logo img {
+    width: 70px;
+  }
+}
+
+
+/* Footer: white logo on the slate background */
+.footer-brand img.footer-logo {
+  width: 210px;
+  height: auto;
+}
