@@ -1,0 +1,9 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "team/:name",
+      "destination": "/team-profiles/:name.html"
+    }
+  ]
+}

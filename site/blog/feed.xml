@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Naturally Balanced Blog</title>
+  <link>https://www.naturallybalancedtherapy.ca/blog/</link>
+  <atom:link href="https://www.naturallybalancedtherapy.ca/blog/feed.xml" rel="self" type="application/rss+xml" />
+  <description>Articles from the Naturally Balanced team, a women's health clinic in Calgary.</description>
+  <language>en-ca</language>
+<!-- ITEMS: newest first. One per post:
+  <item>
+    <title>...</title>
+    <link>https://www.naturallybalancedtherapy.ca/blog/<slug>/</link>
+    <guid>https://www.naturallybalancedtherapy.ca/blog/<slug>/</guid>
+    <pubDate>Tue, 09 Jun 2026 09:00:00 -0600</pubDate>
+    <description>one or two sentence summary</description>
+  </item>
+-->
+  <item>
+    <title>Why You Can&#x27;t Separate Breathing From Core Function</title>
+    <link>https://www.naturallybalancedtherapy.ca/blog/why-you-cant-separate-breathing-from-core-function/</link>
+    <guid>https://www.naturallybalancedtherapy.ca/blog/why-you-cant-separate-breathing-from-core-function/</guid>
+    <pubDate>Tue, 09 Jun 2026 19:37:59 +0000</pubDate>
+    <author>naturallybalancedtherapy@shaw.ca (Dr. Melissa Reinke)</author>
+    <description>Your core is a pressure system driven by your breath. Why core exercises alone often miss the mark, and how to start reconnecting breathing and core function.</description>
+  </item>
+  <item>
+    <title>Just Breathe…</title>
+    <link>https://www.naturallybalancedtherapy.ca/blog/just-breathe/</link>
+    <guid>https://www.naturallybalancedtherapy.ca/blog/just-breathe/</guid>
+    <pubDate>Wed, 31 Jan 2024 16:50:08 +0000</pubDate>
+    <author>naturallybalancedtherapy@shaw.ca (Dr. Melissa Reinke)</author>
+    <description>How a shallow breathing pattern feeds neck tension, core weakness, jaw issues and stress, and simple ways to start retraining a deeper, 360-degree breath.</description>
+  </item>
+  <item>
+    <title>What&#x27;s a Core, Anyway?</title>
+    <link>https://www.naturallybalancedtherapy.ca/blog/whats-a-core/</link>
+    <guid>https://www.naturallybalancedtherapy.ca/blog/whats-a-core/</guid>
+    <pubDate>Sun, 14 Jan 2024 00:41:10 +0000</pubDate>
+    <author>naturallybalancedtherapy@shaw.ca (Dr. Melissa Reinke)</author>
+    <description>Your core is more than your abs: it&#x27;s the abdominal canister between your diaphragm and pelvic floor. What it does, and what throws it off balance.</description>
+  </item>
+</channel>
+</rss>

@@ -3697,3 +3697,514 @@ summary::-webkit-details-marker {
     padding: 20px;
   }
 }
+
+
+/* ===============================
+   TEAM PROFILE PAGES (/team/<name>)
+================================ */
+.team-info h3 a:hover {
+  color: #b88f91;
+}
+
+a.read-more-btn {
+  display: inline-block;
+}
+
+.profile-hero {
+  padding: 70px 20px;
+  background-color: #f6eded;
+  background-image:
+    radial-gradient(circle at 15% 25%, rgba(214, 176, 184, 0.35), transparent 60%),
+    radial-gradient(circle at 85% 20%, rgba(198, 221, 218, 0.35), transparent 55%);
+}
+
+.profile-hero-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.profile-photo img {
+  width: 100%;
+  max-width: 420px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  display: block;
+  border-radius: 160px 160px 24px 24px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.08);
+}
+
+.profile-breadcrumb {
+  font-family: "Century Gothic", sans-serif;
+  font-size: 0.9rem;
+  color: #777;
+  margin: 0 0 10px;
+}
+
+.profile-breadcrumb a {
+  text-decoration: underline;
+}
+
+.profile-summary h1 {
+  font-family: 'Hoefler Text', "Century Gothic", serif;
+  font-size: clamp(2.2rem, 4vw, 3rem);
+  font-weight: 500;
+  color: #2f2f2f;
+  margin: 0 0 6px;
+}
+
+.profile-role {
+  font-family: "Century Gothic", sans-serif;
+  font-style: italic;
+  font-size: 1.1rem;
+  color: #555;
+  margin: 0 0 6px;
+}
+
+.profile-credentials {
+  font-family: "Century Gothic", sans-serif;
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+  color: #4f484d;
+  margin: 0 0 6px;
+}
+
+.profile-intro {
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: #4a4a4a;
+  margin: 18px 0 24px;
+}
+
+.profile-detail h2 {
+  font-family: "Century Gothic", sans-serif;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #777;
+  margin: 0 0 8px;
+}
+
+.profile-detail ul {
+  margin: 0 0 24px;
+  padding-left: 18px;
+  color: #4a4a4a;
+  line-height: 1.6;
+}
+
+.profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 26px;
+}
+
+.profile-links a {
+  font-family: "Century Gothic", sans-serif;
+  font-size: 0.9rem;
+  padding: 8px 16px;
+  border: 1px solid #c7a2a4;
+  border-radius: 30px;
+  color: #4f484d;
+  background: #fff;
+  transition: background-color 0.2s ease;
+}
+
+.profile-links a:hover {
+  background-color: #f3e6e7;
+}
+
+.profile-areas {
+  padding: 50px 20px;
+  background: #fff;
+  text-align: center;
+}
+
+.profile-areas-inner {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.profile-areas h2,
+.profile-story h2 {
+  font-family: 'Hoefler Text', serif;
+  font-size: 2rem;
+  color: #2f2f2f;
+  margin: 0 0 24px;
+}
+
+.profile-area-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.profile-area-links a {
+  font-family: "Century Gothic", sans-serif;
+  font-size: 0.95rem;
+  padding: 10px 20px;
+  border-radius: 30px;
+  background: #f4f6f6;
+  color: #4f484d;
+  transition: background-color 0.2s ease;
+}
+
+.profile-area-links a:hover {
+  background: #e3dee1;
+}
+
+.profile-story {
+  padding: 60px 20px 80px;
+  background: #f5f5f5;
+}
+
+.profile-story-inner {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.profile-story p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #4a4a4a;
+  margin: 0 0 18px;
+}
+
+.profile-back a {
+  font-family: "Century Gothic", sans-serif;
+  color: #0077cc;
+}
+
+@media (max-width: 800px) {
+  .profile-hero-inner {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .profile-photo img {
+    max-width: 320px;
+    margin: 0 auto;
+  }
+}
+
+/* ===============================
+   BLOG (/blog/ and /blog/<post>/)
+================================ */
+.blog-list {
+  padding: 60px 20px 80px;
+  background: #f5f5f5;
+}
+
+.blog-list-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 36px;
+}
+
+.blog-card {
+  background: #fff;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.blog-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+
+.blog-card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+}
+
+.blog-card-body {
+  padding: 20px 24px 26px;
+}
+
+.blog-card h2 {
+  font-family: 'Hoefler Text', serif;
+  font-size: 1.35rem;
+  color: #2f2f2f;
+  margin: 0 0 8px;
+}
+
+.blog-card p {
+  font-size: 0.98rem;
+  line-height: 1.6;
+  color: #555;
+  margin: 0 0 10px;
+}
+
+.post-meta {
+  font-family: "Century Gothic", sans-serif;
+  font-size: 0.9rem;
+  color: #777;
+}
+
+.post-meta a {
+  text-decoration: underline;
+}
+
+.post-header {
+  padding: 60px 20px 40px;
+  background-color: #f6eded;
+  text-align: center;
+}
+
+.post-header-inner {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.post-header h1 {
+  font-family: 'Hoefler Text', "Century Gothic", serif;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 500;
+  color: #2f2f2f;
+  margin: 0 0 16px;
+}
+
+.post-byline {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+}
+
+.post-byline img {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.post-byline a {
+  text-decoration: underline;
+}
+
+.post-body {
+  padding: 50px 20px 70px;
+  background: #fff;
+}
+
+.post-body-inner {
+  max-width: 720px;
+  margin: 0 auto;
+  font-size: 1.08rem;
+  line-height: 1.8;
+  color: #3f3f3f;
+}
+
+.post-body-inner h2 {
+  font-family: 'Hoefler Text', serif;
+  font-size: 1.7rem;
+  color: #2f2f2f;
+  margin: 40px 0 14px;
+}
+
+.post-body-inner h3 {
+  font-size: 1.25rem;
+  color: #2f2f2f;
+  margin: 28px 0 10px;
+}
+
+.post-body-inner img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 18px;
+  margin: 10px 0 24px;
+}
+
+.post-body-inner a {
+  color: #0077cc;
+  text-decoration: underline;
+}
+
+.post-hero-image {
+  width: 100%;
+  max-width: 900px;
+  display: block;
+  margin: 0 auto;
+  border-radius: 24px;
+}
+
+.post-author-box {
+  max-width: 720px;
+  margin: 40px auto 0;
+  padding: 24px;
+  border-radius: 20px;
+  background: #f4f6f6;
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+
+.post-author-box img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.post-author-box p {
+  margin: 4px 0 0;
+  font-size: 0.98rem;
+  line-height: 1.6;
+}
+
+.post-note {
+  font-size: 0.9rem;
+  color: #777;
+  font-style: italic;
+}
+
+
+/* ===============================
+   ABOUT MENU: team members under Our Team
+================================ */
+.dropdown-content a.dropdown-person {
+  padding-left: 28px;
+  font-size: 0.92em;
+  color: #6a6a6a;
+}
+
+.topnav.responsive .dropdown .dropdown-content a.dropdown-person {
+  padding-left: 40px;
+}
+
+/* ===============================
+   TEAM PROFILE: previous / team / next
+================================ */
+.profile-nav {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 36px 20px 50px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 16px;
+  align-items: center;
+}
+
+.profile-nav a {
+  font-family: "Century Gothic", sans-serif;
+  color: #4f484d;
+}
+
+.profile-nav-prev,
+.profile-nav-next {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 14px 20px;
+  border-radius: 18px;
+  background: #f4f6f6;
+  font-family: 'Hoefler Text', serif;
+  font-size: 1.1rem;
+  transition: background-color 0.2s ease;
+}
+
+.profile-nav-prev span,
+.profile-nav-next span {
+  font-family: "Century Gothic", sans-serif;
+  font-size: 0.85rem;
+  color: #777;
+}
+
+.profile-nav-next {
+  text-align: right;
+}
+
+.profile-nav-prev:hover,
+.profile-nav-next:hover {
+  background: #e3dee1;
+}
+
+.profile-nav-team {
+  padding: 12px 22px;
+  border: 1px solid #c7a2a4;
+  border-radius: 30px;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.profile-nav-team:hover {
+  background: #f3e6e7;
+}
+
+@media (max-width: 700px) {
+  .profile-nav {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .profile-nav-team {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+}
+
+
+/* Blog: picture inside a post */
+.post-figure {
+  margin: 28px auto 32px;
+  max-width: 420px;
+  text-align: center;
+}
+
+.post-figure img {
+  width: 100%;
+  height: auto;
+  margin: 0 0 8px;
+}
+
+.post-figure figcaption {
+  font-size: 0.85rem;
+  color: #777;
+}
+
+
+/* Menu: keep dropdown items on one line */
+.dropdown-content a {
+  white-space: nowrap;
+}
+
+@media screen and (max-width: 850px) {
+  .topnav.responsive .dropdown .dropdown-content a {
+    white-space: normal;
+  }
+}
+
+
+/* Menu: seven items fit on one line on narrower desktops */
+.nav-items > a,
+.nav-items > .dropdown .dropbtn {
+  white-space: nowrap;
+}
+
+@media screen and (min-width: 851px) and (max-width: 1050px) {
+  .logo img {
+    width: 130px;
+  }
+
+  .nav-items {
+    gap: 2px;
+  }
+
+  .nav-items > a,
+  .nav-items > .dropdown .dropbtn {
+    padding: 8px 6px;
+    font-size: 0.95em;
+  }
+}
