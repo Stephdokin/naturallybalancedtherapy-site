@@ -12,6 +12,9 @@ RewriteRule ^ https://www.naturallybalancedtherapy.ca%{REQUEST_URI} [R=301,L]
 # Old page removed Dec 2026: send it to the current menopause page
 RewriteRule ^chiro_menopause_consultation(\.html)?$ /menopause_consult [R=301,L,NC]
 
+# Car accident page removed Dec 2026: send it to the main chiropractic page
+RewriteRule ^chiro_mva(\.html)?$ /chiropractic [R=301,L,NC]
+
 # Team profiles: the files live in /team-profiles/<name>.html and show at /team/<name>
 RewriteCond %{THE_REQUEST} \s/team-profiles/([a-z-]+?)(\.html)?[\s?] [NC]
 RewriteRule ^ /team/%1 [R=301,L]
