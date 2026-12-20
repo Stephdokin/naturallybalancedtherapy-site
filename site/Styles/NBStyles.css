@@ -1750,6 +1750,7 @@ a:focus {
   padding-left: 22px;
   position: relative;
   color: #5f5f5f;
+  break-inside: avoid;
 }
 
 .focus-reasons li::before {
@@ -2022,6 +2023,7 @@ a:focus {
   padding-left: 22px;
   position: relative;
   color: #5f5f5f;
+  break-inside: avoid;
 }
 
 .focus-service-reasons li::before {
