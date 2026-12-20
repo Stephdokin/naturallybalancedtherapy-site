@@ -4262,3 +4262,33 @@ a.read-more-btn {
   width: 210px;
   height: auto;
 }
+
+
+/* For Referring Practitioners section (pelvic health pages) */
+.referring-practitioners {
+  padding: 70px 20px;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.referring-practitioners-inner {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 40px 36px;
+  background-color: #fbf8f8;
+  border: 1px solid #e8dfe0;
+  border-radius: 20px;
+}
+
+.referring-practitioners h3 {
+  font-size: 1.6rem;
+  color: #2f3a3d;
+  margin-bottom: 14px;
+}
+
+.referring-practitioners p {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: #4f5b60;
+  margin-bottom: 28px;
+}
