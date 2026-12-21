@@ -4292,3 +4292,33 @@ a.read-more-btn {
   color: #4f5b60;
   margin-bottom: 28px;
 }
+
+
+/* For Referring Practitioners section: phones */
+@media screen and (max-width: 600px) {
+  .referring-practitioners {
+    padding: 36px 14px;
+  }
+
+  .referring-practitioners-inner {
+    padding: 28px 20px;
+    border-radius: 16px;
+  }
+
+  .referring-practitioners h3 {
+    font-size: 1.35rem;
+    margin-bottom: 12px;
+  }
+
+  .referring-practitioners p {
+    font-size: 0.98rem;
+    line-height: 1.55;
+    text-align: left;
+    margin-bottom: 22px;
+  }
+
+  .referring-practitioners .focus-service-booking-button {
+    display: block;
+    padding: 14px 20px;
+  }
+}
