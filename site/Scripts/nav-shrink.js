@@ -4,7 +4,9 @@
   if (!nav) return;
   var ticking = false;
   function update() {
-    nav.classList.toggle("scrolled", window.scrollY > 40);
+    // Two trigger points, so stopping near one of them can't flick the menu back and forth
+    if (window.scrollY > 80) nav.classList.add("scrolled");
+    else if (window.scrollY < 62) nav.classList.remove("scrolled");
     ticking = false;
   }
   window.addEventListener("scroll", function () {

@@ -1,3 +1,10 @@
+# Browsers check for a newer version of pages, styles and scripts on every visit, so updates show right away
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html|css|js)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
+
 Options -MultiViews
 RewriteEngine On
 
