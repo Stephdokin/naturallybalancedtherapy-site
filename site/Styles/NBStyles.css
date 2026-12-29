@@ -2667,9 +2667,14 @@ font-size: 1rem;
   margin-left: 1rem;
 }
 
-/* Rotate + into × when active */
+/* Show a minus instead of the plus when open */
 .accordion-item.active .accordion-icon {
-  transform: rotate(45deg);
+  font-size: 0;
+}
+
+.accordion-item.active .accordion-icon::after {
+  content: "\2212";
+  font-size: 1.4rem;
 }
 
 .accordion-item.active .accordion-content {
@@ -4321,4 +4326,86 @@ a.read-more-btn {
     display: block;
     padding: 14px 20px;
   }
+}
+
+/* Booking strip: direct Jane links in the title band and by the booking section */
+.book-strip {
+  margin-top: 26px;
+}
+
+.book-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.book-strip a.book-first,
+.book-strip a.book-return {
+  display: inline-block;
+  border: 1px solid #4f484d;
+  border-radius: 40px;
+  text-decoration: none;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.book-strip a.book-first {
+  padding: 15px 32px;
+  font-size: 1.05rem;
+  background-color: #4f484d;
+  color: #ffffff;
+}
+
+.book-strip a.book-return {
+  padding: 11px 24px;
+  font-size: 1rem;
+  background-color: #ffffff;
+  color: #4f484d;
+}
+
+.book-strip a.book-first:hover {
+  background-color: #3a3438;
+  color: #ffffff;
+}
+
+.book-strip a.book-return:hover {
+  background-color: #4f484d;
+  color: #ffffff;
+}
+
+.book-strip a:focus-visible {
+  outline: 3px solid #4f484d;
+  outline-offset: 3px;
+}
+
+.book-strip p.book-question {
+  margin: 20px auto 12px;
+  font-size: 1.05rem;
+  color: #4f484d;
+}
+
+.book-question a {
+  color: #4f484d;
+  text-decoration: underline;
+}
+
+#collaborative-approach {
+  scroll-margin-top: 130px;
+}
+
+@media screen and (max-width: 600px) {
+  .book-row {
+    flex-direction: column;
+    align-items: stretch;
+    max-width: 340px;
+    margin: 0 auto;
+  }
+}
+
+/* Links inside intro text */
+.focus-intro-content .lead a {
+  color: #4f484d;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }

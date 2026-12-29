@@ -438,34 +438,12 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 <script>
+// Each question opens and closes on its own; it stays open until the visitor closes it
 document.querySelectorAll(".accordion-button").forEach(button => {
+  button.setAttribute("aria-expanded", "false");
   button.addEventListener("click", function () {
-
-    const item = this.closest(".accordion-item");
-    const isOpen = item.classList.contains("active");
-
-    // Close all accordion items
-    document.querySelectorAll(".accordion-item").forEach(el => {
-      el.classList.remove("active");
-    });
-
-    // If the clicked item was already open, simply close it
-    if (isOpen) return;
-
-    // Open the newly selected item
-    item.classList.add("active");
-
-    // Position the new heading near the top of the screen
-    setTimeout(() => {
-      const position = button.getBoundingClientRect().top + window.scrollY;
-      const offset = 25;
-
-      window.scrollTo({
-        top: position - offset,
-        behavior: "smooth"
-      });
-    }, 320);
-
+    const isOpen = this.closest(".accordion-item").classList.toggle("active");
+    this.setAttribute("aria-expanded", isOpen);
   });
 });
 </script>

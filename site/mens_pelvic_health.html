@@ -114,7 +114,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="focus-hero">
   <div class="focus-hero-inner">
     <h1>Men's Pelvic Health</h1>
-   </div>
+    <div class="book-strip">
+      <div class="book-row">
+        <a href="https://naturallybalanced.janeapp.com/#/staff_member/25/treatment/192" target="_blank" rel="noopener" class="book-first">Book Physiotherapy First Visit</a>
+        <a href="https://naturallybalanced.janeapp.com/#/staff_member/27/treatment/232" target="_blank" rel="noopener" class="book-first">Book Acupuncture First Visit</a>
+      </div>
+      <p class="book-question">Not sure which? <a href="#collaborative-approach">See how they work together</a></p>
+    </div>
+  </div>
 </section>
 
 <section class="focus-intro">
@@ -134,7 +141,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
      pelvic pain, or discomfort with sitting or sex.</p>
      <p class="lead">
        These concerns are common, but they can be hard to talk about, and many men don't know that pelvic health care is an option
-       for them. Our pelvic health physiotherapist and acupuncturist offer private, respectful, unhurried care, and work together
+       for them. Our <a href="/physio_mens_pelvic_health">pelvic health physiotherapist</a> and <a href="/acup_mens_pelvic_health">acupuncturist</a> offer private, respectful, unhurried care, and work together
        to help you understand your symptoms and what can be done about them.</p>
     </div>
 
@@ -157,7 +164,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </ul>
   </div>
 </section>
-<section class="therapy-accordion">
+
+<section class="focus-pathways">
+  <div class="container">
+    <h3>Treatments for Men's Pelvic Health</h3>
+
+    <div class="pathway-links">
+      <a href="/physio_mens_pelvic_health">Men's Pelvic Health Physiotherapy</a>
+      <a href="/acup_mens_pelvic_health">Men's Pelvic Health Acupuncture</a>
+    </div>
+  </div>
+</section>
+
+<section class="therapy-accordion" id="collaborative-approach">
   <h2>A Collaborative Approach</h2>
   <p style="text-align:center">Pelvic symptoms are rarely caused by just one thing. Our physiotherapist and acupuncturist work
   together to help you understand your symptoms and support your recovery in a connected way.
@@ -209,17 +228,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 
-<section class="focus-pathways">
-  <div class="container">
-    <h3>Helpful Resources</h3>
-
-    <div class="pathway-links">
-      <a href="/physio_mens_pelvic_health">Men's Pelvic Health Physiotherapy</a>
-      <a href="/acup_mens_pelvic_health">Men's Pelvic Health Acupuncture</a>
-    </div>
-  </div>
-</section>
-
 <section class="referring-practitioners">
   <div class="referring-practitioners-inner">
     <h3>For Referring Practitioners</h3>
@@ -238,7 +246,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       that best fits your needs.
     </p>
 <div class="cta-buttons">
-      <a href="https://naturallybalanced.janeapp.com/"  target="_blank" class="cta-primary">Book an Appointment</a>
+      <a href="https://naturallybalanced.janeapp.com/#/staff_member/25/treatment/192" target="_blank" rel="noopener" class="cta-primary">Book Physiotherapy First Visit</a>
+      <a href="https://naturallybalanced.janeapp.com/#/staff_member/27/treatment/232" target="_blank" rel="noopener" class="cta-primary">Book Acupuncture First Visit</a>
       <a href="/contact_us" class="cta-secondary">Contact Us</a>
 </div>
   </div>
@@ -335,34 +344,12 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 <script>
+// Each question opens and closes on its own; it stays open until the visitor closes it
 document.querySelectorAll(".accordion-button").forEach(button => {
+  button.setAttribute("aria-expanded", "false");
   button.addEventListener("click", function () {
-
-    const item = this.closest(".accordion-item");
-    const isOpen = item.classList.contains("active");
-
-    // Close all accordion items
-    document.querySelectorAll(".accordion-item").forEach(el => {
-      el.classList.remove("active");
-    });
-
-    // If the clicked item was already open, simply close it
-    if (isOpen) return;
-
-    // Open the newly selected item
-    item.classList.add("active");
-
-    // Position the new heading near the top of the screen
-    setTimeout(() => {
-      const position = button.getBoundingClientRect().top + window.scrollY;
-      const offset = 25;
-
-      window.scrollTo({
-        top: position - offset,
-        behavior: "smooth"
-      });
-    }, 320);
-
+    const isOpen = this.closest(".accordion-item").classList.toggle("active");
+    this.setAttribute("aria-expanded", isOpen);
   });
 });
 </script>
