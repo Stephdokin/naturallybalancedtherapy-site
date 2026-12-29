@@ -4513,3 +4513,30 @@ a.read-more-btn {
     margin-bottom: 5px;
   }
 }
+
+/* Treatment pages: link back to the practitioner, and a booking button beside the intro text */
+.focus-service-hero p.with-practitioner {
+  margin: 0;
+}
+
+.with-practitioner a,
+a.text-link {
+  color: #4f484d;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.with-practitioner a:hover,
+a.text-link:hover {
+  color: #2f2f2f;
+}
+
+.book-strip-left {
+  text-align: left;
+}
+
+@media screen and (max-width: 900px) {
+  .book-strip-left {
+    text-align: center;
+  }
+}
